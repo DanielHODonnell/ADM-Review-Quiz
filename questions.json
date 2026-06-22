@@ -1,0 +1,254 @@
+
+[
+  {
+    "question": "Which of the following must be in place before a Target Table schema can be imported into Design?",
+    "answers": [
+      "Field scope must be set in Design",
+      "Design must be Synced to Map",
+      "ADM must have the table’s schema stored as a System Type",
+      "Target contacts must be assigned"
+    ],
+    "correctIndexes": [2],
+    "type": "single"
+  },
+  {
+    "question": "The Developer will be responsible for approving mapping decisions for the Target in Map.",
+    "answers": ["True", "False"],
+    "correctIndexes": [1],
+    "type": "single"
+  },
+  {
+    "question": "If you want the fields in Design to appear under Map, which field Visibility option is correct?",
+    "answers": ["Target", "Source", "Both", "All of the above"],
+    "correctIndexes": [3],
+    "type": "single"
+  },
+  {
+    "question": "During the ADM process, how do you ensure that a field is always populated?",
+    "answers": [
+      "Set it as a key field to ensure it can’t be empty",
+      "Nothing. This is something that needs to be done directly in the target ERP",
+      "Make the field business required",
+      "Make the field Optional and register in map the relation between this field and the delivery information"
+    ],
+    "correctIndexes": [2],
+    "type": "single"
+  },
+  {
+    "question": "If the Visibility is set to None in Design, you cannot use Map to do the mappings.",
+    "answers": ["True", "False"],
+    "correctIndexes": [0],
+    "type": "single"
+  },
+  {
+    "question": "Which user is responsible for performing the Sync to Map?",
+    "answers": [
+      "Business User (Bavita)",
+      "Data Expert (Elias)",
+      "Team Supervisor (Tyler)",
+      "Developer (Dane)",
+      "Any of these users, depending on the project"
+    ],
+    "correctIndexes": [4],
+    "type": "single"
+  },
+  {
+    "question": "Which is true of the Status of Sync area in Design? Select all that apply.",
+    "answers": [
+      "All Design changes are tracked automatically",
+      "The list contains the changes across all Targets",
+      "The list shows changes since the last time Sync to Map was performed",
+      "Unwanted changes can be identified and corrected before a Sync to Map is performed"
+    ],
+    "correctIndexes": [0, 2, 3],
+    "type": "multiple"
+  },
+  {
+    "question": "Which is not part of the mapping process?",
+    "answers": [
+      "Identify the table used for mapping",
+      "Sync to Map",
+      "Define how the target field will be populated using Action Types",
+      "Submit rules for approval"
+    ],
+    "correctIndexes": [1],
+    "type": "single"
+  },
+  {
+    "question": "At which level should you map if you want to change all records regardless of where it originated?",
+    "answers": ["Source", "Target", "Design", "Field"],
+    "correctIndexes": [1],
+    "type": "single"
+  },
+  {
+    "question": "Which statement is incorrect?",
+    "answers": [
+      "The source database is identified in Map.",
+      "You can identify more than one source table in Map to populate a target",
+      "Each source is mapped individually",
+      "The source table is identified in Map"
+    ],
+    "correctIndexes": [0],
+    "type": "single"
+  },
+
+  {
+    "question": "You can default a subset of records by using the Rule Where Clause.",
+    "answers": ["True", "False"],
+    "correctIndexes": [0],
+    "type": "single"
+  },
+  {
+    "question": "Xref and RuleXref are the only action types that are used in the Value Mapping process.",
+    "answers": ["True", "False"],
+    "correctIndexes": [0],
+    "type": "single"
+  },
+  {
+    "question": "Which is TRUE about RuleXref?",
+    "answers": [
+      "Value Mapping may be performed without modifying the source",
+      "If a rule is not provided for the RuleXref action, you are still able to perform the cross reference part of the process",
+      "Target and Source tables are refreshed before performing Value Mapping",
+      "Descriptions cannot be displayed when using RuleXref, they can only be displayed for Xref"
+    ],
+    "correctIndexes": [2],
+    "type": "single"
+  },
+  {
+    "question": "This Mapping Status is required before a mapping can be submitted for approval:",
+    "answers": ["Pending Review", "In Progress", "Design Required", "Complete"],
+    "correctIndexes": [1],
+    "type": "single"
+  },
+  {
+    "question": "To use the Submit Mapping Approval functionality, highlight:",
+    "answers": [
+      "1 record",
+      "2 records",
+      "0 records",
+      "All records with yellow (In Progress) mapping status"
+    ],
+    "correctIndexes": [0],
+    "type": "single"
+  },
+
+  {
+    "question": "Every time there is a new Run ID, the report needs to be generated first.",
+    "answers": ["True", "False"],
+    "correctIndexes": [0],
+    "type": "single"
+  },
+  {
+    "question": "Why does the business person need to click on \"generate\" the report to access it?",
+    "answers": [
+      "This executes the report",
+      "This assigns the report to you",
+      "This creates a time stamp to compare when the report was assigned to when it was accessed"
+    ],
+    "correctIndexes": [2],
+    "type": "single"
+  },
+  {
+    "question": "You can only have one report pushed into the quick list at a time.",
+    "answers": ["True", "False"],
+    "correctIndexes": [1],
+    "type": "single"
+  },
+
+  {
+    "question": "Which are universal naming convention rules? Select all that apply.",
+    "answers": [
+      "Using medial capitals",
+      "Using double spacing",
+      "Using underscores",
+      "Adding the developer’s initials"
+    ],
+    "correctIndexes": [0, 2],
+    "type": "multiple"
+  },
+  {
+    "question": "Which is the correct format for a source table name?",
+    "answers": [
+      "[Prefix][Legacy System]_[Legacy Table]_[Target System Table]",
+      "[Prefix][Target System Table]_[Legacy System]_[Legacy Table]_[Action/Suffix]",
+      "[Prefix][Target System Table]_[Legacy System]_[Legacy Table]",
+      "[Prefix][Target System Table]_[Legacy Table]_[Legacy System]"
+    ],
+    "correctIndexes": [2],
+    "type": "single"
+  },
+
+  {
+    "question": "Which elements are combined to create a Migration Hierarchy?",
+    "answers": [
+      "Wave, Process Area, Target",
+      "Object, Process Area, Wave",
+      "Wave, Process Area, Object, Owner"
+    ],
+    "correctIndexes": [1],
+    "type": "single"
+  },
+
+  {
+    "question": "Choose the correct order for processing AutoGen",
+    "answers": [
+      "Create Target Tables, Create Source Tables, Create Target Rules, Create Source Rules",
+      "Create Source Tables, Create Target Tables, Create Target Rules, Create Source Rules",
+      "Create Target Tables, Create Target Rules, Create Source Rules, Create Source Tables",
+      "Create Target Tables, Create Target Rules, Create Source Tables, Create Source Rules"
+    ],
+    "correctIndexes": [3],
+    "type": "single"
+  },
+
+  {
+    "question": "To view the changes for a field, access History in Map.",
+    "answers": ["True", "False"],
+    "correctIndexes": [0],
+    "type": "single"
+  },
+
+  {
+    "question": "Which Rule executes last?",
+    "answers": [
+      "120 srLFA1_BASIC00_Vendors_zORT02UpdSel",
+      "40 srLFA1_BASIC00_Vendors_zERDATUpdSel",
+      "420 srLFA1_BASIC00_Vendors_zKTOKKUpdSel",
+      "150 srLFA1_BASIC00_Vendors_zSTRAS2UpdSel"
+    ],
+    "correctIndexes": [2],
+    "type": "single"
+  },
+    
+  {
+    "question": "Actionable report types are:",
+    "answers": [
+      "Business Readiness, Target Readiness and Error",
+      "Business Readiness, Business Relevancy and Error",
+      "Error",
+      "Post Load, Business Readiness and Error"
+    ],
+    "correctIndexes": [0],
+    "type": "single"
+  },
+
+  {
+    "question": "Select the correct process to create an export:",
+    "answers": [
+      "Create a package in Assemble; Create an Export in SQL; Register the Export in ADM; Assign the Package previously created",
+      "Create an Export in SQL; Click on the Vertical View of ttLFA1; Select the Export; Add the Export created in SQL",
+      "Create a Package in SQL; Create an Export in SQL; Register the Export in ADM",
+      "Create an Export in SQL; Register the Export in ADM"
+    ],
+    "correctIndexes": [3],
+    "type": "single"
+  },
+
+  {
+    "question": "An Export cannot have data coming from different Targets.",
+    "answers": ["True", "False"],
+    "correctIndexes": [1],
+    "type": "single"
+  }
+]
