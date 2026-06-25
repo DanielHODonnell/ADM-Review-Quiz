@@ -14,7 +14,7 @@ const quizData = [
       {
         question: 'The Developer will be responsible for approving mapping decisions for the Target in Map.',
         answers: ['True', 'False'],
-        correctIndexes: [1],
+        correctIndexes: [0],
         type: 'single',
       },
       {
@@ -199,7 +199,7 @@ const quizData = [
           'Making the best decisions and finding the best solutions in a migration',
           'Eliminating defects in the dataset',
         ],
-        correctIndexes: [2],
+        correctIndexes: [1],
         type: 'single',
       },
       {
@@ -496,7 +496,7 @@ const quizData = [
           'The Developer is notified via the Mapping Approval page',
           'Only mappings with a Mapping Status of Complete show on the Mapping Approval page',
         ],
-        correctIndexes: [1],
+        correctIndexes: [0],
         type: 'single',
       },
       {
@@ -989,7 +989,7 @@ function renderQuestion() {
     statusText.textContent = '';
     statusText.className = 'status';
 
-    const hint = item.type === 'multiple' ? '(Select all that apply)' : '(Select one answer)';
+    const hint = item.type === 'multiple' ? '(Select all that apply)' + (item.answers.length > 1 ? ` (${item.correctIndexes.length} options)` : '') : '(Select one answer)';
     const answerOrder = state.answerOrder || (isMockExam ? getShuffledOrder(item.answers.length) : Array.from({ length: item.answers.length }, (_, index) => index));
     if (isMockExam && !state.answerOrder) {
         state.answerOrder = answerOrder;
